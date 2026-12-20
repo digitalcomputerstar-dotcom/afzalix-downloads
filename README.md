@@ -19,6 +19,12 @@ Pakistani dukaanon ke liye khaas banaya gaya hai, Roman Urdu ke saath.
 Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
 
+## 🎬 Video dekhein — Afzalix ka taaruf (Urdu)
+
+[![Afzalix intro video — click karke dekhein](images/video-thumbnail.png)](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/blob/master/video/Afzalix_Buyer_Intro_16x9.mp4)
+
+**▶ [Video chalane ke liye yahan click karein](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/blob/master/video/Afzalix_Buyer_Intro_16x9.mp4)** — sirf 57 second mein billing, stock, udhaar khata aur reports ki jhalak, Urdu mein.
+
 ## 📸 Software ki jhalak
 
 ![Dashboard — aaj ki sale, stock aur udhaar ek nazar mein](images/dashboard.png)
