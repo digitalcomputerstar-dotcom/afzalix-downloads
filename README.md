@@ -13,8 +13,8 @@ Pakistani dukaanon ke liye khaas banaya gaya hai, Roman Urdu ke saath.
 
 | Aap ka computer | Download |
 |---|---|
-| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3.2/Afzalix_1.3.2_x64-setup.exe) |
-| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3.2/Afzalix_1.3.2_x86-setup.exe) |
+| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3.3/Afzalix_1.3.3_x64-setup.exe) |
+| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3.3/Afzalix_1.3.3_x86-setup.exe) |
 
 Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
@@ -56,12 +56,14 @@ koi card, koi payment nahi chahiye trial ke liye.
 - Supplier se khareed aur un ka hisaab, roz ke kharchay
 - Din band karne (day closing) ka hisaab — cash milan aur farq saaf nazar
 - Sale, munafa, stock value aur udhaar ki reports
+- **Slow items (jo nahi bik rahe)** — 30/60/90 din se na bikne walay items, phansa hua paisa aur suggestion (discount / supplier return / price check) ke saath
 
 ### 🔐 Data ki hifazat
 - Data **encrypted** hai aur aap ke apne computer par rehta hai — internet ke baghair chalta hai
 - **Google Drive backup** — computer kharab ho jaye to doosre computer par data wapas
+- **Cloud backup (permission ke saath, v1.3.3)** — Settings → Data safety se permission mangein, Afzal approve karein ge to password-encrypted cloud backup on hoga (free limit 4 MB; backup password yaad rakhein, bhool gaye to cloud restore nahi hoga). Drive/USB backup waisay hi chalta hai
 - Admin aur Cashier alag alag PIN ke saath — cashier ko cost aur munafa nazar nahi aata
-- **18 themes / rang** — Light, Dark, Teal ke ilawa Emerald, Royal Blue, Violet, Sunset Orange, Rose, Light Clean, Slate Dark, Midnight, Ocean Cyan, Golden Amber, Forest Green, Maroon, Indigo, Pink Blossom aur Charcoal Gold; apna custom rang aur font size bhi adjust kar sakte hain (upar palette button ya Settings se)
+- **18 themes / rang** — Light, Dark, Teal ke ilawa Emerald, Royal Blue, Violet, Sunset Orange, Rose, Light Clean, Slate Dark, Midnight, Ocean Cyan, Golden Amber, Forest Green, Maroon, Indigo, Pink Blossom aur Charcoal Gold; apna custom accent rang bhi chun sakte hain — halka ya gehra, jo rang ho text hamesha saaf parha jata hai; font size bhi adjust hota hai (upar palette button ya Settings se)
 
 ## 💰 Licence kaisay milega
 
