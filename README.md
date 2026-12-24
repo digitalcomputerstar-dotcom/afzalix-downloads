@@ -13,17 +13,11 @@ Pakistani dukaanon ke liye khaas banaya gaya hai, Roman Urdu ke saath.
 
 | Aap ka computer | Download |
 |---|---|
-| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.2.9/Afzalix_1.2.9_x64-setup.exe) |
-| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.2.9/Afzalix_1.2.9_x86-setup.exe) |
+| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3.0/Afzalix_1.3.0_x64-setup.exe) |
+| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3.0/Afzalix_1.3.0_x86-setup.exe) |
 
 Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
-
-## 🎬 Video dekhein — Afzalix ka taaruf (Urdu)
-
-[![Afzalix intro video — click karke dekhein](images/video-thumbnail.png)](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/blob/master/video/Afzalix_Buyer_Intro_16x9.mp4)
-
-**▶ [Video chalane ke liye yahan click karein](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/blob/master/video/Afzalix_Buyer_Intro_16x9.mp4)** — sirf 57 second mein billing, stock, udhaar khata aur reports ki jhalak, Urdu mein.
 
 ## 📸 Software ki jhalak
 
@@ -67,11 +61,7 @@ koi card, koi payment nahi chahiye trial ke liye.
 - Data **encrypted** hai aur aap ke apne computer par rehta hai — internet ke baghair chalta hai
 - **Google Drive backup** — computer kharab ho jaye to doosre computer par data wapas
 - Admin aur Cashier alag alag PIN ke saath — cashier ko cost aur munafa nazar nahi aata
-- Light, Dark aur Teal theme
-
-### 💬 Madad / Assistant
-- Software ke andar hi **Madad / Assistant** — koi masla ho to neeche corner wale dialogue box mein pooch lein, likh kar ya bol kar (mic), jawab awaaz mein bhi sun sakte hain
-- Masla hal na ho to ek button se **WhatsApp support 0344-7668865** par rabta
+- **18 themes / rang** — Light, Dark, Teal ke ilawa Emerald, Royal Blue, Violet, Sunset Orange, Rose, Light Clean, Slate Dark, Midnight, Ocean Cyan, Golden Amber, Forest Green, Maroon, Indigo, Pink Blossom aur Charcoal Gold; apna custom rang aur font size bhi adjust kar sakte hain (upar palette button ya Settings se)
 
 ## 💰 Licence kaisay milega
 
