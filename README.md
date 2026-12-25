@@ -13,8 +13,8 @@ Pakistani dukaanon ke liye khaas banaya gaya hai, Roman Urdu ke saath.
 
 | Aap ka computer | Download |
 |---|---|
-| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.2/Afzalix_1.2_x64-setup.exe) |
-| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.2/Afzalix_1.2_x86-setup.exe) |
+| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3/Afzalix_1.3_x64-setup.exe) |
+| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.3/Afzalix_1.3_x86-setup.exe) |
 
 Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
