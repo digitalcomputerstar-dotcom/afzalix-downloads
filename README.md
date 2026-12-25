@@ -13,8 +13,8 @@ Pakistani dukaanon ke liye khaas banaya gaya hai, Roman Urdu ke saath.
 
 | Aap ka computer | Download |
 |---|---|
-| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.1/Afzalix_1.1_x64-setup.exe) |
-| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.1/Afzalix_1.1_x86-setup.exe) |
+| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.2/Afzalix_1.2_x64-setup.exe) |
+| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.2/Afzalix_1.2_x86-setup.exe) |
 
 Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
@@ -67,7 +67,7 @@ koi card, koi payment nahi chahiye trial ke liye.
 
 ## 💰 Licence kaisay milega
 
-Price aur plan ke liye WhatsApp karein — **03096094512**
+Price aur plan ke liye WhatsApp karein — **0344-7668865**
 
 1. Software download karke 14 din free trial chalayein
 2. Pasand aaye to software mein jo **machine code** nazar aata hai, woh WhatsApp par bhejein
@@ -102,11 +102,11 @@ Backup Google Drive par rakhein, naye computer par restore kar lein.
 Licence naye computer ke liye WhatsApp par rabta karein.
 
 **Support kaisay milegi?**
-WhatsApp par: **03096094512** — setup, training aur maslay mein rehnumai milegi.
+WhatsApp par: **0344-7668865** — setup, training aur maslay mein rehnumai milegi.
 
 ---
 
 ![Afzalix poster](images/poster.png)
 
 **Afzalix — by Afzal** · Shop Management Software for Pakistani shopkeepers ·
-WhatsApp: **03096094512**
+WhatsApp: **0344-7668865**
