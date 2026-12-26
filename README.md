@@ -13,8 +13,8 @@ Pakistani dukaanon ke liye khaas banaya gaya hai, Roman Urdu ke saath.
 
 | Aap ka computer | Download |
 |---|---|
-| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.6/Afzalix_1.6_x64-setup.exe) |
-| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.6/Afzalix_1.6_x86-setup.exe) |
+| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix Download karein**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.8/Afzalix_1.8_x64-setup.exe) |
+| Purana computer (32-bit) | [Afzalix 32-bit Download](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v1.8/Afzalix_1.8_x86-setup.exe) |
 
 Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
@@ -62,7 +62,7 @@ koi card, koi payment nahi chahiye trial ke liye.
 - Data **encrypted** hai aur aap ke apne computer par rehta hai — internet ke baghair chalta hai
 - **Google Drive backup** — computer kharab ho jaye to doosre computer par data wapas
 - **Cloud backup (permission ke saath, v1.3.3)** — Settings → Data safety se permission mangein, Afzal approve karein ge to password-encrypted cloud backup on hoga (free limit 4 MB; backup password yaad rakhein, bhool gaye to cloud restore nahi hoga). Drive/USB backup waisay hi chalta hai
-- Admin aur Cashier alag alag PIN ke saath — cashier ko cost aur munafa nazar nahi aata
+- Admin aur Cashier alag alag PIN ke saath — cashier ko cost aur munafa nazar nahi aata, aur Settings/backup sirf Admin khol sakta hai
 - **18 themes / rang** — Light, Dark, Teal ke ilawa Emerald, Royal Blue, Violet, Sunset Orange, Rose, Light Clean, Slate Dark, Midnight, Ocean Cyan, Golden Amber, Forest Green, Maroon, Indigo, Pink Blossom aur Charcoal Gold; apna custom accent rang bhi chun sakte hain — halka ya gehra, jo rang ho text hamesha saaf parha jata hai; font size bhi adjust hota hai (upar palette button ya Settings se)
 
 ## 💰 Licence kaisay milega
