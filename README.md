@@ -18,9 +18,9 @@ purchases, expenses and reports — simple, fast and secure. Made for Pakistani 
 |---|---|
 | **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix v2.0 Download (ZIP)**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix_2.0_x64-setup.zip) |
 | Purana computer (32-bit) | [Afzalix v2.0 32-bit (ZIP)](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix_2.0_x86-setup.zip) |
-| **Owner mobile app (Android)** — dukaan ki progress phone par | [Afzalix Owner App](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix-Owner-1.4.apk) |
+| **Owner mobile app (Android)** — dukaan ki progress phone par | [Afzalix Owner App (ZIP)](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix-Owner-1.4.zip) |
 
-Size sirf **~4 MB** hai. Download **ZIP file** mein hai taake file corrupt na ho — ZIP khol kar (Extract) andar wali setup file chalayein. / The download is a **ZIP file** so it does not get corrupted — extract it and run the setup file inside.
+Size sirf **~4 MB** hai. Download **ZIP file** mein hai taake file corrupt na ho — ZIP khol kar (Extract) andar wali setup file chalayein. / The download is a **ZIP file** so it does not get corrupted — extract it and run the setup file inside. Owner App ZIP khol kar andar wali APK install karein. / Extract the Owner App ZIP and install the APK inside.
 
 Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
