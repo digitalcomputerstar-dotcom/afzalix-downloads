@@ -16,11 +16,13 @@ purchases, expenses and reports — simple, fast and secure. Made for Pakistani 
 
 | Aap ka computer / Your computer | Download |
 |---|---|
-| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix v2.0 Download**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix_2.0_x64-setup.exe) |
-| Purana computer (32-bit) | [Afzalix v2.0 32-bit](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix_2.0_x86-setup.exe) |
+| **Windows 10 / 11 (64-bit)** — zyada tar computers | [**Afzalix v2.0 Download (ZIP)**](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix_2.0_x64-setup.zip) |
+| Purana computer (32-bit) | [Afzalix v2.0 32-bit (ZIP)](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix_2.0_x86-setup.zip) |
 | **Owner mobile app (Android)** — dukaan ki progress phone par | [Afzalix Owner App](https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/download/v2.0/Afzalix-Owner-1.4.apk) |
 
-Size sirf **~4 MB** hai. Install karke **"Start 14-day free trial"** dabayein —
+Size sirf **~4 MB** hai. Download **ZIP file** mein hai taake file corrupt na ho — ZIP khol kar (Extract) andar wali setup file chalayein. / The download is a **ZIP file** so it does not get corrupted — extract it and run the setup file inside.
+
+Install karke **"Start 14-day free trial"** dabayein —
 koi card, koi payment nahi chahiye trial ke liye.
 
 Latest release: https://github.com/digitalcomputerstar-dotcom/afzalix-downloads/releases/tag/v2.0
@@ -107,7 +109,7 @@ Receipt ki zuban alag setting hai (English ya Urdu script).
 ## 📖 Guideline — shuru kaise karein / How to start
 
 ### Roman Urdu
-1. Upar se **Afzalix v2.0** download karke install karein (Windows 10/11).
+1. Upar se **Afzalix v2.0 ZIP** download karein, ZIP khol kar (Extract) andar wali setup file se install karein (Windows 10/11).
 2. Software kholein, **zuban chunein** — English ya Roman Urdu.
 3. Dukaan ka naam aur tafseel likhein, Admin PIN rakhein.
 4. **"Start 14-day free trial"** dabayein — saare features khul jayenge.
@@ -118,7 +120,7 @@ Receipt ki zuban alag setting hai (English ya Urdu script).
 9. Kahin atak jayein to software ke andar **Madad / Assistant** se poochein, ya WhatsApp karein.
 
 ### English
-1. Download and install **Afzalix v2.0** above (Windows 10/11).
+1. Download the **Afzalix v2.0 ZIP** above, extract it, and install using the setup file inside (Windows 10/11).
 2. Open the software and **choose your language** — English or Roman Urdu.
 3. Enter your shop name and details, and set an Admin PIN.
 4. Press **"Start 14-day free trial"** — all features unlock.
